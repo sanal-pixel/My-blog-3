@@ -1,0 +1,4 @@
+baseURL = 'https://My-blog-3.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'ananke'
